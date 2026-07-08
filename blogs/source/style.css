@@ -1,0 +1,274 @@
+@font-face {
+  font-family: 'Product Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Open Sans'), local('OpenSans'), url(https://fonts.gstatic.com/s/productsans/v5/HYvgU2fE2nRJvZ5JFAumwegdm0LZdjqr5-oayXSOefg.woff2) format('woff2');
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0px;
+  /*user-select: none;*/
+  scroll-behavior: smooth;
+}
+.footer > h3{
+  padding: 2px;
+  font-family: ubuntu;
+  font-weight: 100;
+}
+.footer{
+  background: #343a40;
+  padding: 12px;
+  margin: 0px;
+  margin-top: 5px;
+}
+.container > li{
+  font-family: poppins;
+  font-size: 1.25em;
+  margin: 12px;
+  list-style: disc;
+  /*color: #2d47ff;*/
+
+}
+.menu-mobile{
+  text-align: center;
+  display: none;
+}
+.menu-mobile > li{
+  list-style: none;
+  font-family: ubuntu;
+  font-size: 1em;
+  line-height: 1.5;
+}
+.menu{
+  display: inline;
+  float: right;
+  display: none;
+}
+.menu > img{
+  width: 24px;
+}
+a{
+  color: blue;
+  text-decoration: none;
+}
+img{
+  width: 100%;
+  padding: 3%;
+}
+.nav-bar{
+  padding: 12px;
+  background:#343a40 ;
+  color: white;
+}
+.nav-bar > h2{
+  display: inline;
+  font-family: roboto !important;
+  color: white;
+  font-size: 1.5em;
+}
+.nav-bar > h2 > a{
+  color: white;
+  letter-spacing: 1.5px;
+}
+.nav-bar > li{
+  display: inline;
+  margin: 0.5em;
+  font-family: ubuntu;
+  font-size: 1.25em;
+}
+.nav-bar > li > a{
+  color: white;
+}
+h1{
+  font-family: ubuntu;
+  /*color: #2d47ff;*/
+}
+h2{
+  font-family: ubuntu;
+  margin-top: 12px;
+  font-size: 1.75em;
+  color: #2d47ff;
+}
+p{
+  /* font-family: poppins; */
+  font-family: verdana;
+  line-height: 1.5;
+  color: #6b7280;
+  font-size: 1.25em;
+  /*width: 60vw;*/
+  margin-top: 12px;
+  padding: 2%;
+  text-align: justify;
+}
+.source-info{
+  margin-top:0px;
+  padding: 0px;
+  padding-left: 2%;
+  
+}
+h3{
+  font-family: poppins;
+  padding: 2%;
+  font-size: 1.55em;
+}
+.container{
+  margin-right: 300px;
+  margin-left:300px;
+  margin-top: 12px;
+}
+
+
+
+a{
+  text-decoration: none;
+  color: inherit;
+}
+.h-red{
+  color: #ff5d8f;
+}
+.h-pup{
+  color: #2d47ff;
+}
+.h-green{
+  color: #70e000;
+}
+.h-yellow{
+  color: #ff8800;
+}
+.h-orange{
+ color: orange;
+}
+
+.inside-post{
+  border: 2px solid rgb(207, 207, 207);
+  background: white;
+  display: flex;
+  flex-direction: row;
+  /* flex-wrap: wrap; */
+}
+.img-post{
+  width: inherit;
+  flex: 1;
+}
+.img-post > img{
+  width: 18vw;
+  height: 100%;
+}
+.related-content > p{
+  padding: 0px;
+  font-size: 1.15em;
+
+}
+.related-content{
+  padding: 6px;
+}
+.inside-post{
+  margin-top:4%;
+}
+h4{
+  margin: 0px;
+  font-size: 1.25em;
+  font-family: ubuntu;
+}
+.related-content > button{
+  /* background: red; */
+  background: white;
+  padding: 5px;
+  font-family: poppins;
+  color: black;
+  border: 1px solid black;
+  margin-top: 5px;
+}
+.related-content > button:hover{
+  /* background: red; */
+  border: 1px solid white;
+  background: black;
+  color: white;
+}
+
+@media only screen and (max-width: 1024px){
+  .container{
+    width: 70%;
+    margin: 0px auto;
+  }
+}
+@media only screen and (max-width: 600px){
+  .menu{
+    display: initial;
+    /*background: white;*/
+    /*border: 2px solid white;*/
+    /*padding: 12px;*/
+  }
+  .menu-mobile{
+    text-align: center;
+  }
+  .menu-mobile > li > a{
+    color: white;
+  }
+  .nav-bar > li{
+    display: none;
+  }
+  .menu > img{
+    margin: 0px;
+  }
+  .container{
+    margin: 0px;
+    padding: 12px;
+    width: 100%;
+  }
+  h1{
+    font-size: 1.75em;
+  }
+  p{
+    width: 100%;
+    font-size: 18px;
+  }
+  img{
+    padding: 0px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+  h2{
+    font-size:22px;
+  }
+  .img-post > img{
+    height: 85%;
+    margin: 0px;
+    width: 32vw;
+    margin-left: 4px;
+    margin-top: 12px;
+    
+  }
+
+  .related-content > p{
+    font-size:70%;
+    text-align: start;
+    margin: 2px;
+    line-height: 1.45;
+  }
+  .related-content > h2{
+    font-size:1.05em;
+    margin: 0px;
+    padding: 2px;
+  }
+  .related-content{
+    margin-left: 2%;
+    margin: 0px;
+  }
+  .related-content > button{
+    font-size: 0.75em;
+    padding: 4px;
+  }
+}
+@media only screen and (max-height: 400px){
+  *{
+    display: none;
+  }
+}
+h2 > p{
+  font-size: 1em;
+  display: inline;
+  color: black;
+  font-weight: 100;
+}

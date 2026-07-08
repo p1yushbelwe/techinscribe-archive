@@ -1,0 +1,281 @@
+*{
+  box-sizing: border-box;
+  margin: 0px;
+  scroll-behavior:smooth;
+
+}
+.h-red{
+  color: #ff5d8f;
+}
+.h-pup{
+  color: #2d47ff;
+}
+.h-green{
+  color: #70e000;
+}
+.h-yellow{
+  color: #ff8800;
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+.menu-mobile{
+  text-align: center;
+  display: none;
+}
+.menu-mobile > li{
+  list-style: none;
+  font-family: ubuntu;
+  font-size: 1em;
+  line-height: 1.5;
+}
+.menu-mobile > li > a{
+   color: white;
+}
+.menu{
+  display: inline;
+  float: right;
+  display: none;
+}
+.menu > img{
+  width: 24px;
+}
+body{
+  background:  #F5F6F7;
+  /*background: #e9ecef;*/
+
+}
+.land-page{
+  height: 100vh;
+  /*background: url("../img/cool-background (1).png");*/
+  background-repeat: no-repeat;
+  background-size: cover;
+  background: #F5F6F7;
+
+}
+.main-container{
+  height: 100vh;
+}
+.nav-bar{
+  padding: 12px;
+  background:#343a40 ;
+  color: white;
+}
+.nav-bar > h2{
+  display: inline;
+  font-family: roboto !important;
+}
+.nav-bar > h2 > a{
+  letter-spacing: 1.5px;
+}
+.nav-bar > li{
+  display: inline;
+  margin: 0.5em;
+  font-family: ubuntu;
+  font-size: 1.25em;
+}
+/*color : #6c757d*/
+.main-content {
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.main-content > h1{
+  font-family: ubuntu !important;
+  margin-top: 2%;
+  font-size: 2em;
+}
+.main-content > p{
+  font-family: roboto;
+  font-size: 1.5em;
+  width: 60%;
+  text-align: center;
+  color: #6b7280;
+}
+
+.pup{
+  color: #2d47ff;
+}
+
+img{
+  width: 25%;
+  /*height: 100%;*/
+}
+
+.card-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 100vh;
+  flex-wrap: wrap;
+}
+.card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  width: 350px;
+  text-align: center;
+  border: 2px solid #e5e7eb;
+  border-radius:6px ;
+  height:60vh;
+  /*background: #F1F3F0;*/
+  box-shadow: black 0px 0px 11px 0px;
+}
+.card > h2{
+  font-family: ubuntu;
+  font-size: 2em;
+  /*color: #2d47ff;*/
+}
+.card > p{
+  font-family: roboto;
+  margin-top: 6%;
+  /*font-weight: 600;*/
+  color: #6b7280;
+  line-height: 1.5;
+}
+.card > button{
+  margin-top: 6%;
+  padding: 9px;
+  font-family: helvetica;
+  background: transparent;
+  border: 2px solid black;
+  color: black;
+  font-size: 1em;
+  font-weight: 600;
+}
+.card > button:hover{
+  background: black;
+  color: white;
+  border-radius:2px ;
+  border-radius: 2px solid white;
+}
+
+.trending{
+  /*background: url("../img/cool-background.svg");*/
+  background-size: cover;
+  background-repeat: no-repeat;
+  /*background: #e9ecef;*/
+  /*background:  #F5F6F7;*/
+}
+
+.trend-card{
+  display: flex;
+  height: fit-content;
+  flex-direction: row;
+
+}
+.main-card{
+  padding: 12px;
+  border-radius: 7px ;
+  border: 2px solid #e5e7eb;
+  height: fit-content;
+  flex: 1;
+  width: fit-content;
+  margin: 4%;
+  background: #F7F7F7;
+  /*box-shadow: 0px 0px 11px 2px;*/
+  line-height: 1.5;
+}
+.main-card > *{
+  margin: 3px;
+}
+.main-card > h2{
+  font-family: ubuntu;
+  /*color: #2d47ff;*/
+  /*color: #ff5d8f;*/
+  font-size: 1.65em;
+}
+.main-card > p{
+  font-size: 1em;
+  font-family: roboto;
+}
+.main-card > button{
+  padding: 6px;
+  font-family: ubuntu;
+  font-size: 1em;
+  color: #6395f6;
+  background: transparent;
+  border:2px solid grey;
+}
+.main-card > button:hover{
+  background:#dc3545;
+  color: white;
+  border: 2px solid #dc3545;
+}
+.footer{
+  background: #343a40;
+  padding: 12px;
+}
+
+@media only screen and (max-width: 1024px){
+  .card{
+    width: 30%;
+    height: 60vh;
+  }
+}
+@media only screen and (max-width: 768px){
+  .card-container{
+    height: fit-content;
+  }
+  .card{
+    width: 350px;
+    height: 60vh;
+  }
+  .last{
+    margin: 8px;
+  }
+  .card-container{
+    flex-wrap: wrap;
+  }
+  .trend-card{
+    flex-direction: column;
+
+  }
+  .main-card{
+    margin: 12px;
+  }
+}
+@media only screen and (max-width: 600px){
+  .main-content{
+    height: 100vh;    
+  }
+  .main-content > h1{
+    font-size: 1.25em;
+  }
+  .main-content > p{
+    font-size: 1em;
+    margin-top:1% ;
+  }
+  .card{
+    margin-top: 1em;
+    width: 90%
+  }
+  img{
+    width: 50%;
+    /*height: 30%;*/
+  }
+  .nav-bar > li{
+    display: none;
+  }
+  .menu{
+    display: initial;
+    /*background: white;*/
+    /*border: 2px solid white;*/
+    /*padding: 12px;*/
+  }
+  .menu-mobile{
+    text-align: center;
+  }
+
+}
+@media only screen and (max-height: 400px){
+  *{
+    display: none;
+  }
+}

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Browse Blogs - techinscribe.com</title>
+	<meta name="title" content="Browse Blogs - techinscribe.com">
+	<link rel="icon" href="favicon.ico">
+    <meta name="description"
+      content="Welcome to to techinscribe.com, Browse best and recent Blogs published on you on our website.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+	<link href="https://fonts.googleapis.com/css2?family=Roboto&amp;family=Ubuntu:wght@400;500&amp;display=swap"
+		rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Poppins&amp;family=Roboto:ital@1&amp;display=swap"
+		rel="stylesheet">
+</head>
+<style>
+	* {
+		margin: 0px;
+		box-sizing: border-box;
+	}
+
+	h2 {
+		font-family: ubuntu;
+	}
+
+	p {
+		font-family: poppins;
+	}
+
+	a {
+		color: inherit;
+		text-decoration: none;
+	}
+
+	.nav-bar {
+		padding: 12px;
+		background: #343a40;
+		color: white;
+	}
+
+	.nav-bar>h2 {
+		display: inline;
+		font-family: roboto !important;
+	}
+
+	.nav-bar>li {
+		display: inline;
+		margin: 0.5em;
+		font-family: ubuntu;
+		font-size: 1.25em;
+	}
+
+	.menu-mobile {
+		text-align: center;
+		display: none;
+	}
+
+	.menu-mobile>li {
+		list-style: none;
+		font-family: ubuntu;
+		font-size: 1em;
+		line-height: 1.5;
+	}
+
+	.menu-mobile>li>a {
+		color: white;
+	}
+
+	.menu {
+		display: inline;
+		float: right;
+		display: none;
+	}
+
+	.menu>img {
+		width: 24px;
+	}
+
+	/* none */
+	img {
+		width: inherit;
+		margin: 0px;
+	}
+
+	.container {
+		margin: 0px auto;
+		width: 55%;
+	}
+
+	.inside-post {
+		border: 2px solid rgb(207, 207, 207);
+		background: white;
+		display: flex;
+		flex-direction: row;
+		padding: 6px;
+		/* flex-wrap: wrap; */
+	}
+
+	.img-post {
+		width: inherit;
+		flex: 1;
+	}
+
+	.img-post>img {
+		width: 18vw;
+		height: 100%;
+	}
+
+	.related-content>p {
+		padding: 0px;
+
+	}
+
+	.related-content {
+		padding: 6px;
+	}
+
+	.inside-post {
+		margin-top: 5%;
+	}
+
+	h4 {
+		margin: 0px;
+		font-size: 1.25em;
+		font-family: ubuntu;
+	}
+
+	.related-content>button {
+		/* background: red; */
+		background: white;
+		padding: 5px;
+		font-family: poppins;
+		color: black;
+		border: 1px solid black;
+		margin-top: 5px;
+	}
+
+	.related-content>button:hover {
+		/* background: red; */
+		border: 1px solid white;
+		background: black;
+		color: white;
+	}
+
+	.footer {
+		background: #343a40;
+		padding: 12px;
+	}
+	@media screen and (max-width:1024px){
+		.container{
+			width: 65%;
+		}
+	}
+	@media only screen and (max-width:768px) {
+		.container{
+			width: 95%;
+		}
+	}
+	@media only screen and (max-width: 500px) {
+		.container {
+			width: 100%;
+			margin: 0px;
+		}
+
+		.nav-bar>li {
+			display: none;
+		}
+
+		.menu {
+			display: initial;
+			/*background: white;*/
+			/*border: 2px solid white;*/
+			/*padding: 12px;*/
+		}
+
+		.menu-mobile {
+			text-align: center;
+		}
+
+		.img-post>img {
+			height: 85%;
+			margin: 0px;
+			width: 32vw;
+			margin-left: 4px;
+			margin-top: 12px;
+
+		}
+
+		.related-content>p {
+			font-size: 70%;
+			text-align: start;
+			margin: 2px;
+			line-height: 1.45;
+		}
+
+		.related-content>h2 {
+			font-size: 1.05em;
+			margin: 0px;
+			padding: 2px;
+		}
+
+		.related-content {
+			margin-left: 2%;
+			margin: 0px;
+		}
+
+		.related-content>button {
+			font-size: 0.75em;
+			padding: 4px;
+		}
+	}
+
+	@media only screen and (max-height: 400px) {
+		* {
+			display: none;
+		}
+	}
+
+</style>
+
+<body>
+	<div class="nav-bar">
+		<h2 class="yo"><a href="index.html" class="">techinscribe.com</a></h2>
+		<li><a href="blogs.html">Blogs</a></li>
+		<li><a href="About_us.html">About us</a></li>
+		<li><a href="contact.html">Contact</a></li>
+		<div class="menu">
+			<img src="img/menu.svg" onclick="toggle()" />
+		</div>
+		<div class="menu-mobile">
+			<li style="margin-top: 12px;"><a href="blogs.html">Blogs</a></li>
+			<li><a href="About_us.html">About us</a></li>
+			<li><a href="contact.html">Contact</a></li>
+		</div>
+	</div>
+	<div class="container">
+		<div class="related-post">
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="Blogs/images/best-site-to-get-coupon/img1.png" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/website-to-get-coupons-you-must-use.html">Amazing website to get coupons.</a></h2>
+					<p>Coupon and deals saves money, If you also want to get daily coupons and deals for various online platform, Checkout this blog.</p>
+					<button><a href="Blogs/website-to-get-coupons-you-must-use..html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1593784991188-c899ca07263b?ixid=MnwxMjA3fDB8MHxzZWFyY2h8N3x8d2F0Y2hpbmclMjB0dnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+					alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/3-best-apps-to-watch-anime.html">3 best apps to watch anime.</a></h2>
+					<p>If you are regular anime series watcher and want to watch them online then in this blog we have provided 3 best apps to watch anime.</p>
+					<button><a href="Blogs/3-best-apps-to-watch-anime.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?ixid=MnwxMjA3fDB8MHxzZWFyY2h8NHx8bW92aWV8ZW58MHx8MHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+					alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/how-to-download-movie.html">How to download movie for free.</a></h2>
+					<p>If you want to download movies for free, then checkout this blog we had discuss about a great website here, checkout this blog.</p>
+					<button><a href="Blogs/how-to-download-movie.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1610993645506-62310119735e?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cHViZ3xlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/how-to-download-pubg.html">How to download pubg.</a></h2>
+					<p>How to download the game pubg, even if it is ban in several countries, checkout this blog, techinscribe.com.</p>
+					<button><a href="Blogs/how-to-download-pubg.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="Blogs/images/3-ways-to-take-screenshot-on-your-pc/download.jpg" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/3-Best-way-to-take-screenshot-on-your-pc.html">How to take screen shot on your pc.</a></h2>
+					<p>You are using windows and need to take your screens shot, but have a problem in it, Don't worry this blog is for you.</p>
+					<button><a href="Blogs/3-Best-way-to-take-screenshot-on-your-pc.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.firstpost.com/wp-content/uploads/2019/04/hotstart-logo-1024.jpg" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/how-to-download-hotstar-video.html">How to download hotstar video.</a></h2>
+					<p>How to download hotstar video for free, if you are a hotstar  and for certain reason you want to download that video, then checkout this blog .</p>
+					<button><a href="Blogs/how-to-download-hotstar-video.html">Browse more</a></button>
+				</div>
+			</div>
+		
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixid=MnwxMjA3fDB8MHxzZWFyY2h8NXx8Y29kZXxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/5-youtube-channel-to-learn-coding.html">5 youtube channels to learn coding</a></h2>
+					<p>Coding is being learnt by many peoples nowadays, If you are also interested in coding and want to learn coding, this blog will help you.</p>
+					<button><a href="Blogs/5-youtube-channel-to-learn-coding.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Nnx8Y29sb3J8ZW58MHx8MHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/best-site-to-choose-color.html">Best Website to choose colours</a></h2>
+					<p>You are doing a project and want to quickly choose colour combination, but having problem in it, read this blog.</p>
+					<button><a href="Blogs/best-site-to-choose-color.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MTF8fHNvbmd8ZW58MHx8MHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/best-site-to-download-song.html">Best Website to download songs.</a></h2>
+					<p>Downloading songs offline can help you to listen songs anytime anywhere, If you also want to download songs offline, checkout this blog.</p>
+					<button><a href="Blogs/best-site-to-download-song.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://wallpaperaccess.com/full/1312000.jpg" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/3-best-site-to-download-mod-apk.html">3 websites to download mod apks.</a></h2>
+					<p>Mod applications are modified applications which give extra premium features, if you also want to download mod applications then checkout this blog.</p>
+					<button><a href="Blogs/3-best-site-to-download-mod-apk.html">Browse more</a></button>
+				</div>
+			</div>
+			<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1603985529862-9e12198c9a60?ixid=MnwxMjA3fDB8MHxzZWFyY2h8MXx8dnBufGVufDB8fDB8fA%3D%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/5-best-vpn-apps-on-playstore.html">5 Best vpn apps on playstore</a></h2>
+					<p>Many website are there on the internet, which cannot be access in a particular region or country, to access them vpn are used</p>
+					<button><a href="Blogs/5-best-vpn-apps-on-playstore.html">Browse more</a></button>
+				</div>
+			</div>
+      		<div class="inside-post">
+				<div class="img-post">
+					<img src="https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Nnx8bGlzdGVufGVufDB8fDB8fA%3D%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=60" alt="Error Ocurred">
+				</div>
+				<div class="related-content">
+					<h2><a href="Blogs/3-best-site-to-download-mod-apk.html">3 best apps to listen songs</a></h2>
+					<p>Songs and change mood, if you are confused in selecting a app to listen songs online, then this blog is for you.</p>
+					<button><a href="Blogs/3-best-apps-to-listen-songs.html">Browse more</a></button>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="footer">
+		<h3 style="text-align:center;font-family:sans-serif;margin: 0px;color: white;">Copyright 2020 - 2021</h3>
+		<h3 style="text-align:center;font-family:sans-serif;margin: 0px;color: white;">@Piyush - author</h3>
+	</div>
+</body>
+<script src="source/index.js"></script>
+
+</html>
